@@ -1,0 +1,17 @@
+import streamlit as st
+import panda as pd
+
+st.title("License Management OOREDO")
+
+file = st.file_uploader("Upload Main Excel File", type=['xls', 'xlsx'])
+name_item = st.text_input("Input License Item", "Type here...")
+Quantity= st.text_input("Quantity", "Type here...")
+
+if st.button("Check License"):
+     try:
+        st.success('license is {name_item:}')
+        st.success('Quantity is {Quantity:}')
+
+     except:
+        st.error("Please enter valid license.")
+        
